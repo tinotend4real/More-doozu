@@ -1,0 +1,126 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #463030;
+  color: #6e5555;
+  font-family: 'Helvetica', Arial, sans-serif;
+}
+
+/* HEADER */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #111;
+}
+
+.logo {
+  height: 300px; /* very big logo */
+  width: auto;
+}
+
+/* NAV */
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  text-transform: lowercase;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #f3e3d3;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+.cta {
+  margin-top: 20px;
+  padding: 10px 24px;
+  border: 1px solid #fff;
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.cta:hover {
+  background: white;
+  color: black;
+}
+
+/* PRODUCTS GRID */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 40px;
+}
+
+.product-card {
+  text-align: center;
+  border: 2px solid #080501;
+  padding: 10px;
+  background-color: #413219;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-image img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+/* Product info */
+.product-info h3 {
+  margin-top: 10px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.product-info span {
+  display: block;
+  margin-top: 5px;
+  color: #f3f3f3;
+}
+
+/* Add to Basket button */
+.add-to-basket {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background-color: #929292;
+  color: #b6953b;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.add-to-basket:hover {
+  background-color: #80271d;
+}
